@@ -1,3 +1,3 @@
-# rent-hub
+# Rent Hub
 
-This is from Arif Rabbani......
+Initial Next.js setup
